@@ -1,0 +1,344 @@
+﻿Governor_ID,Name,State,Party,Start_Year,End_Year
+1,Cecil H. Underwood,WV,Republican,1957,1961
+1,Cecil H. Underwood,WV,Republican,1997,2001
+2,Henry Bellmon,OK,Republican,1963,1967
+2,Henry Bellmon,OK,Republican,1987,1991
+3,Wally Hickel,AK,Alaskan Independence Party,1966,1969
+3,Wally Hickel,AK,Alaskan Independence Party,1990,1994
+4,Bruce King,NM,Democratic,1971,1975
+4,Bruce King,NM,Democratic,1979,1983
+4,Bruce King,NM,Democratic,1991,1995
+5,Edwin Edwards,LA,Democratic,1972,1980
+5,Edwin Edwards,LA,Democratic,1984,1988
+5,Edwin Edwards,LA,Democratic,1992,1996
+6,Jerry Brown,CA,Democratic,1975,1983
+6,Jerry Brown,CA,Democratic,2011,2019
+7,James R. Thompson,IL,Republican,1977,1991
+8,Jim Hunt,NC,Democratic,1977,1985
+8,Jim Hunt,NC,Democratic,1993,2001
+9,Richard A. Snelling,VT,Republican,1977,1985
+9,Richard A. Snelling,VT,Republican,1991,1991
+10,"Forrest Hood James, Jr.",AL,Democratic,1979,1983
+10,"Forrest Hood James, Jr.",AL,Democratic,1995,1999
+11,Bill Clinton,AR,Democratic,1979,1981
+11,Bill Clinton,AR,Democratic,1983,1992
+12,Bill Janklow,SD,Republican,1979,1987
+12,Bill Janklow,SD,Republican,1995,2003
+13,William O'Neill,CT,Democratic,1980,1991
+14,Thomas Kean,NJ,Republican,1982,1990
+15,George Deukmejian,CA,Republican,1983,1991
+16,Joe Frank Harris,GA,Democratic,1983,1991
+17,Terry Branstad,IA,Republican,1983,1999
+17,Terry Branstad,IA,Republican,2011,2017
+18,Michael Dukakis,MA,Democratic,1983,1991
+19,James Blanchard,MI,Democratic,1983,1991
+20,Mario Cuomo,NY,Democratic,1983,1994
+21,Dick Celeste,OH,Democratic,1983,1991
+22,Michael Castle,DE,Republican,1985,1992
+23,John Ashcroft,MO,Republican,1985,1993
+24,James G. Martin,NC,Republican,1985,1993
+25,George Sinner,ND,North Dakota Democratic-Nonpartisan League Party,1985,1992
+26,Edward D. DiPrete,RI,Republican,1985,1991
+27,Norman H. Bangerter,UT,Republican,1985,1993
+28,Madeleine Kunin,VT,Democratic,1985,1991
+29,Booth Gardner,WA,Democratic,1985,1993
+30,Steve Cowper,AK,Democratic,1986,1990
+31,John D. Waihee III,HI,Democratic,1986,1994
+32,Gerald L. Baliles,VA,Democratic,1986,1990
+33,Harold Guy Hunt,AL,Republican,1987,1993
+34,Roy Romer,CO,Democratic,1987,1999
+35,Bob Martinez,FL,Republican,1987,1991
+36,Cecil D. Andrus,ID,Democratic,1987,1995
+37,Mike Hayden,KS,Republican,1987,1991
+38,Wallace G. Wilkinson,KY,Democratic,1987,1991
+39,William Donald Schaefer,MD,Democratic,1987,1995
+40,John R. McKernan,ME,Republican,1987,1995
+41,Kay A. Orr,NE,Republican,1987,1991
+42,Garrey Carruthers,NM,Republican,1987,1991
+43,Neil Goldschmidt,OR,Democratic,1987,1991
+44,Robert P. Casey,PA,Democratic,1987,1995
+45,"Carroll A. Campbell, Jr.",SC,Republican,1987,1995
+46,George S. Mickelson,SD,Republican,1987,1993
+47,Ned McWherter,TN,Democratic,1987,1995
+48,Bill Clements,TX,Republican,1987,1991
+49,Tommy Thompson,WI,Republican,1987,2001
+50,Mike Sullivan,WY,Democratic,1987,1995
+51,Rose Mofford,AZ,Democratic,1988,1991
+52,Buddy Roemer,LA,Reform Party of the United States of America,1988,1992
+53,Ray Mabus,MS,Democratic,1988,1992
+54,Evan Bayh,IN,Democratic,1989,1997
+55,Stan Stephens,MT,Republican,1989,1993
+56,Judd Gregg,NH,Republican,1989,1993
+57,Bob Miller,NV,Democratic,1989,1999
+58,Gaston Caperton,WV,Democratic,1989,1997
+59,James Florio,NJ,Democratic,1990,1994
+60,Douglas Wilder,VA,Independent,1990,1994
+61,Fife Symington,AZ,Republican,1991,1997
+62,Pete Wilson,CA,Republican,1991,1999
+63,Lowell Weicker,CT,Republican,1991,1995
+64,Lawton Chiles,FL,Democratic,1991,1998
+65,Zell Miller,GA,Democratic,1991,1999
+66,Jim Edgar,IL,Republican,1991,1999
+67,Joan Finney,KS,Democratic,1991,1995
+68,Brereton C. Jones,KY,Democratic,1991,1995
+69,Bill Weld,MA,Libertarian Party,1991,1997
+70,John Engler,MI,Republican,1991,2003
+71,Arne Carlson,MN,Republican Party of Minnesota,1991,1999
+72,Ben Nelson,NE,Democratic,1991,1999
+73,George Voinovich,OH,Republican,1991,1998
+74,David Walters,OK,Democratic,1991,1995
+75,Barbara Roberts,OR,Democratic,1991,1995
+76,Bruce Sundlun,RI,Democratic,1991,1995
+77,Ann Richards,TX,Democratic,1991,1995
+78,Howard Dean,VT,Democratic,1991,2003
+79,Jim Guy Tucker,AR,Democratic,1992,1996
+80,Dale E. Wolf,DE,Republican,1992,1993
+81,Kirk Fordice,MS,Republican,1992,2000
+82,Ed Schafer,ND,Republican,1992,2000
+83,"James Elisha Folsom, Jr.",AL,Democratic,1993,1995
+84,Tom Carper,DE,Democratic,1993,2001
+85,Mel Carnahan,MO,Democratic,1993,2000
+86,Marc Racicot,MT,Republican,1993,2001
+87,Ralph D. Hough,NH,Republican,1993,1993
+88,Steve Merrill,NH,Republican,1993,1997
+89,Walter Dale Miller,SD,Republican,1993,1995
+90,Mike Leavitt,UT,Republican,1993,2003
+91,Mike Lowry,WA,Democratic,1993,1997
+92,Tony Knowles,AK,Democratic,1994,2002
+93,Ben Cayetano,HI,Democratic,1994,2002
+94,Christine Todd Whitman,NJ,Republican,1994,2001
+95,George Allen,VA,Republican,1994,1998
+96,John G. Rowland,CT,Republican,1995,2004
+97,Phil Batt,ID,Republican,1995,1999
+98,Bill Graves,KS,Republican,1995,2003
+99,Paul E. Patton,KY,Democratic,1995,2003
+100,Parris Glendening,MD,Democratic,1995,2003
+101,Angus King,ME,Independent,1995,2003
+102,Gary Johnson,NM,Libertarian Party,1995,2003
+103,George Pataki,NY,Republican,1995,2006
+104,Frank Keating,OK,Republican,1995,2003
+105,John Kitzhaber,OR,Democratic,1995,2003
+105,John Kitzhaber,OR,Democratic,2011,2015
+106,Tom Ridge,PA,Republican,1995,2001
+107,Lincoln Almond,RI,Republican,1995,2003
+108,David Beasley,SC,Republican,1995,1999
+109,Don Sundquist,TN,Republican,1995,2003
+110,George W. Bush,TX,Republican,1995,2000
+111,Jim Geringer,WY,Republican,1995,2003
+112,Mike Huckabee,AR,Republican,1996,2007
+113,Murphy J. Foster,LA,Democratic,1996,2004
+114,Jane Dee Hull,AZ,Republican,1997,2003
+115,Frank O'Bannon,IN,Democratic,1997,2003
+116,Paul Cellucci,MA,Republican,1997,2001
+117,Jeanne Shaheen,NH,Democratic,1997,2003
+118,Gary Locke,WA,Democratic,1997,2005
+119,Buddy MacKay,FL,Democratic,1998,1999
+120,Nancy Hollister,OH,Republican,1998,1999
+121,Jim Gilmore,VA,Republican,1998,2002
+122,Don Siegelman,AL,Democratic,1999,2003
+123,Gray Davis,CA,Democratic,1999,2003
+124,Bill Owens,CO,Republican,1999,2007
+125,Jeb Bush,FL,Republican,1999,2007
+126,Roy Barnes,GA,Democratic,1999,2003
+127,Tom Vilsack,IA,Democratic,1999,2007
+128,Dirk Kempthorne,ID,Republican,1999,2006
+129,George Ryan,IL,Republican,1999,2003
+130,Jesse Ventura,MN,Independence Party of Minnesota,1999,2003
+131,Mike Johanns,NE,Democratic,1999,2005
+132,Kenny Guinn,NV,Democratic,1999,2007
+133,Bob Taft,OH,Republican,1999,2007
+134,Jim Hodges,SC,Democratic,1999,2003
+135,Roger B. Wilson,MO,Democratic,2000,2001
+136,Ronnie Musgrove,MS,Democratic,2000,2004
+137,John Hoeven,ND,Democratic,2000,2010
+138,Rick Perry,TX,Democratic,2000,2015
+139,Ruth Ann Minner,DE,Democratic,2001,2009
+140,Jane Swift,MA,Republican,2001,2003
+141,Bob Holden,MO,Democratic,2001,2005
+142,Judy Martz,MT,Republican,2001,2005
+143,Mike Easley,NC,Democratic,2001,2009
+144,Donald DiFrancesco,NJ,Republican,2001,2002
+145,Mark S. Schweiker,PA,Republican,2001,2003
+146,Scott McCallum,WI,Republican,2001,2003
+147,Bob Wise,WV,Democratic,2001,2005
+148,Frank Murkowski,AK,Republican,2002,2006
+149,Linda Lingle,HI,Republican,2002,2010
+150,Jim McGreevey,NJ,Democratic,2002,2004
+151,John Farmer,NJ,Republican,2002,2002
+152,John Orus Bennett III,NJ,Republican,2002,2002
+153,Mark Warner,VA,Democratic,2002,2006
+154,Bob Riley,AL,Republican,2003,2011
+155,Janet Napolitano,AZ,Democratic,2003,2009
+156,Arnold Schwarzenegger,CA,Republican,2003,2011
+157,Sonny Perdue,GA,Democratic,2003,2011
+158,Rod Blagojevich,IL,Democratic,2003,2009
+159,Joe Kernan,IN,Democratic,2003,2005
+160,Kathleen Sebelius,KS,Democratic,2003,2009
+161,Ernie Fletcher,KY,Republican,2003,2007
+162,Mitt Romney,MA,Republican,2003,2007
+163,Bob Ehrlich,MD,Republican,2003,2007
+164,John Baldacci,ME,Democratic,2003,2011
+165,Jennifer Granholm,MI,Democratic,2003,2011
+166,Tim Pawlenty,MN,Republican,2003,2011
+167,Craig Benson,NH,Republican,2003,2005
+168,Bill Richardson,NM,Democratic,2003,2011
+169,Brad Henry,OK,Democratic,2003,2011
+170,Ted Kulongoski,OR,Democratic,2003,2011
+171,Ed Rendell,PA,Democratic,2003,2011
+172,Donald Carcieri,RI,Republican,2003,2011
+173,Mark Sanford,SC,Republican,2003,2011
+174,Mike Rounds,SD,Republican,2003,2011
+175,Phil Bredesen,TN,Democratic,2003,2011
+176,Olene S. Walker,UT,Republican,2003,2005
+177,Jim Douglas,VT,Republican,2003,2011
+178,Jim Doyle,WI,Democratic,2003,2011
+179,Dave Freudenthal,WY,Democratic,2003,2011
+180,Jodi Rell,CT,Republican,2004,2011
+181,Kathleen Blanco,LA,Democratic,2004,2008
+182,Haley Barbour,MS,Republican,2004,2012
+183,Richard Codey,NJ,Democratic,2004,2006
+184,Mitch Daniels,IN,Republican,2005,2013
+185,Matt Blunt,MO,Republican,2005,2009
+186,Brian Schweitzer,MT,Democratic,2005,2013
+187,Dave Heineman,NE,Republican,2005,2015
+188,John Lynch,NH,Democratic,2005,2013
+189,Jon Meade Huntsman Jr.,UT,Republican,2005,2009
+190,Christine Gregoire,WA,Democratic,2005,2013
+191,Joe Manchin,WV,Democratic,2005,2010
+192,Sarah Palin,AK,Republican,2006,2009
+193,Jim Risch,ID,Republican,2006,2007
+194,Jon Corzine,NJ,Democratic,2006,2010
+195,Tim Kaine,VA,Democratic,2006,2010
+196,Mike Beebe,AR,Democratic,2007,2015
+197,Bill Ritter,CO,Democratic,2007,2011
+198,Charlie Crist,FL,Democratic,2007,2011
+199,Chet Culver,IA,Democratic,2007,2011
+200,Butch Otter,ID,Republican,2007,2019
+201,Steve Beshear,KY,Democratic,2007,2015
+202,Deval Patrick,MA,Democratic,2007,2015
+203,Martin O'Malley,MD,Democratic,2007,2015
+204,Jim Gibbons,NV,Republican,2007,2011
+205,Eliot Spitzer,NY,Democratic,2007,2008
+206,Ted Strickland,OH,Democratic,2007,2011
+207,Bobby Jindal,LA,Republican,2008,2016
+208,David Paterson,NY,Democratic,2008,2010
+209,Sean Parnell,AK,Republican,2009,2014
+210,Jan Brewer,AZ,Republican,2009,2015
+211,Jack Markell,DE,Democratic,2009,2017
+212,Pat Quinn,IL,Democratic,2009,2015
+213,Mark Parkinson,KS,Democratic,2009,2011
+214,Jay Nixon,MO,Democratic,2009,2017
+215,Bev Perdue,NC,Democratic,2009,2013
+216,Gary Herbert,UT,Republican,2009,2021
+217,Neil Abercrombie,HI,Democratic,2010,2014
+218,Jack Dalrymple,ND,Republican,2010,2016
+219,Chris Christie,NJ,Republican,2010,2018
+220,Bob McDonnell,VA,Republican,2010,2014
+221,Earl Ray Tomblin,WV,Democratic,2010,2017
+222,Robert J. Bentley,AL,Republican,2011,2017
+223,John Hickenlooper,CO,Democratic,2011,2019
+224,Dannel Malloy,CT,Democratic,2011,2019
+225,Rick Scott,FL,Republican,2011,2019
+226,Nathan Deal,GA,Republican,2011,2019
+227,Sam Brownback,KS,Republican,2011,2018
+228,Paul LePage,ME,Republican,2011,2019
+229,Rick Snyder,MI,Republican,2011,2019
+230,Mark Dayton,MN,Minnesota Democratic–Farmer–Labor Party,2011,2019
+231,Susana Martinez,NM,Republican,2011,2019
+232,Brian Sandoval,NV,Republican,2011,2019
+233,Andrew Cuomo,NY,Democratic,2011,2021
+234,John Kasich,OH,Republican,2011,2019
+235,Mary Fallin,OK,Republican,2011,2019
+236,Tom Corbett,PA,Republican,2011,2015
+237,Lincoln Chafee,RI,Democratic,2011,2015
+238,Nikki Haley,SC,Republican,2011,2017
+239,Dennis Daugaard,SD,Republican,2011,2019
+240,Bill Haslam,TN,Republican,2011,2019
+241,Peter Shumlin,VT,Democratic,2011,2017
+242,Scott Walker,WI,Republican,2011,2019
+243,Matt Mead,WY,Republican,2011,2019
+244,Phil Bryant,MS,Republican,2012,2020
+245,Mike Pence,IN,Republican,2013,2017
+246,Steve Bullock,MT,Democratic,2013,2021
+247,Pat McCrory,NC,Republican,2013,2017
+248,Maggie Hassan,NH,Democratic,2013,2017
+249,Jay Inslee,WA,Democratic,2013,2025
+250,Bill Walker,AK,Independent,2014,2018
+251,David Ige,HI,Democratic,2014,2022
+252,Terry McAuliffe,VA,Democratic,2014,2018
+253,Asa Hutchinson,AR,Republican,2015,2023
+254,Doug Ducey,AZ,Republican,2015,2023
+255,Bruce Rauner,IL,Republican,2015,2019
+256,Matt Bevin,KY,Republican,2015,2019
+257,Charlie Baker,MA,Republican,2015,2023
+258,Larry Hogan,MD,Republican,2015,2023
+259,Pete Ricketts,NE,Republican,2015,2023
+260,Kate Brown,OR,Democratic,2015,2023
+261,Tom Wolf,PA,Democratic,2015,2023
+262,Gina Raimondo,RI,Democratic,2015,2021
+263,Greg Abbott,TX,Republican,2015,
+264,John Bel Edwards,LA,Democratic,2016,2024
+265,Doug Burgum,ND,Republican,2016,2024
+266,Kay Ivey,AL,Republican,2017,
+267,John Carney,DE,Democratic,2017,2025
+268,Kim Reynolds,IA,Republican,2017,
+269,Eric Holcomb,IN,Republican,2017,2025
+270,Eric Greitens,MO,Democratic,2017,2018
+271,Roy Cooper,NC,Democratic,2017,2025
+272,Chris Sununu,NH,Republican,2017,2025
+273,Chuck Morse,NH,Republican,2017,2017
+274,Henry McMaster,SC,Republican,2017,
+275,Phil Scott,VT,Republican,2017,
+276,Jim Justice,WV,Democratic,2017,2025
+277,Mike J. Dunleavy,AK,Republican,2018,
+278,Jeff Colyer,KS,Republican,2018,2019
+279,Mike Parson,MO,Republican,2018,2025
+280,Phil Murphy,NJ,Democratic,2018,2026
+281,Ralph Northam,VA,Democratic,2018,2022
+282,Gavin Newsom,CA,Democratic,2019,
+283,Jared Polis,CO,Democratic,2019,
+284,Ned Lamont,CT,Democratic,2019,
+285,Ron DeSantis,FL,Republican,2019,
+286,Brian Kemp,GA,Republican,2019,
+287,Brad Little,ID,Republican,2019,
+288,JB Pritzker,IL,Democratic,2019,
+289,Laura Kelly,KS,Democratic,2019,
+290,Andy Beshear,KY,Democratic,2019,
+291,Janet T. Mills,ME,Democratic,2019,
+292,Gretchen Whitmer,MI,Democratic,2019,
+293,Tim Walz,MN,Democratic,2019,
+294,Michelle Lujan Grisham,NM,Democratic,2019,
+295,Steve Sisolak,NV,Democratic,2019,2023
+296,Mike DeWine,OH,Republican,2019,
+297,Kevin Stitt,OK,Republican,2019,
+298,Kristi Noem,SD,Republican,2019,2025
+299,Bill Lee,TN,Republican,2019,
+300,Tony Evers,WI,Democratic,2019,
+301,Mark Gordon,WY,Republican,2019,
+302,Tate Reeves,MS,Republican,2020,
+303,Greg Gianforte,MT,Republican,2021,
+304,Kathy Hochul,NY,Democratic,2021,
+305,Daniel McKee,RI,Democratic,2021,
+306,Spencer Cox,UT,Republican,2021,
+307,Josh Green,HI,Democratic,2022,
+308,Sarah Sanders,AR,Republican,2023,
+309,Katie Hobbs,AZ,Democratic,2023,
+310,Maura Healey,MA,Democratic,2023,
+311,Wes Moore,MD,Democratic,2023,
+312,Jim Pillen,NE,Republican,2023,
+313,Joe Lombardo,NV,Republican,2023,
+314,Tina Kotek,OR,Democratic Party of Oregon,2023,
+315,Josh Shapiro,PA,Democratic,2023,
+316,Jeff Landry,LA,Republican,2024,
+317,Kelly M. Armstrong,ND,Republican,2024,
+318,Bethany Hall-Long,DE,Democratic,2025,2025
+319,Matt Meyer,DE,Democratic,2025,
+320,Mike Braun,IN,Republican,2025,
+321,Mike Kehoe,MO,Republican,2025,
+322,Josh Stein,NC,Democratic,2025,
+323,Kelly Ayotte,NH,Republican,2025,
+324,Larry Rhoden,SD,Republican,2025,
+325,Bob Ferguson,WA,Democratic,2025,
+326,Patrick Morrisey,WV,Republican,2025,
+327,Mikie Sherrill,NJ,Democratic,2026,
+328,Abigail Spanberger,VA,Democratic,2026,
