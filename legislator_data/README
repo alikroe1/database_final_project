@@ -1,0 +1,7 @@
+There are 2 raw legislator data tables:
+    - legislators-current was pulled directly from https://github.com/unitedstates/congress-legislators as a csv file.
+    - legislators-historical was also pulled directly from https://github.com/unitedstates/congress-legislators as a csv file.
+
+These tables were combined using create_legislators.py into a clean legislator csv file and a clean has_legislator csv file with the following schemas:
+    Legislators(Bioguide_id, Name, Birthday, Gender) with Bioguide_id as the primary key
+    Has_legislator(Bioguide_id, Year, Chamber, State_name, District, Party)
