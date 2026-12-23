@@ -1,3 +1,5 @@
+-- Outdated
+
 CREATE DATABASE IF NOT EXISTS econ_health_politics;
 USE econ_health_politics;
 

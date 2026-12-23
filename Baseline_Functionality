@@ -1,0 +1,74 @@
+-- Outdated
+
+-- Q1
+WITH congress AS (
+  SELECT `Year`, Chamber,
+         100 * COUNT(DISTINCT CASE WHEN Party LIKE 'Rep%' THEN Bioguide_id END)
+             / COUNT(DISTINCT Bioguide_id) AS rep_pct
+  FROM Has_legislator
+  WHERE `Year` >= 1970
+  GROUP BY `Year`, Chamber
+),
+sp AS (
+  SELECT YEAR(`Date`) AS `Year`, AVG(Price) AS avg_price
+  FROM `S&P500_Historical_Data`
+  WHERE YEAR(`Date`) >= 1970
+  GROUP BY YEAR(`Date`)
+)
+SELECT c.Chamber,
+       FLOOR(c.rep_pct / 5) * 5 AS rep_pct_bucket,
+       ROUND(AVG(sp.avg_price), 2) AS avg_sp500,
+       COUNT(*) AS years
+FROM congress c
+JOIN sp ON sp.`Year` = c.`Year`
+GROUP BY c.Chamber, rep_pct_bucket
+ORDER BY c.Chamber, rep_pct_bucket;
+
+-- Q9
+WITH nbr AS (
+  SELECT b.State_name, hg.`Year`,
+         100 * AVG(g.Party LIKE 'Rep%') AS pct_rep
+  FROM Borders b
+  JOIN Has_Governor hg ON hg.State_name = b.Bordering_state_name
+  JOIN Governor g ON g.Governor_id = hg.Governor_id
+  GROUP BY b.State_name, hg.`Year`
+)
+SELECT FLOOR(n.pct_rep / 25) * 25 AS pct_bucket,
+       ROUND(AVG(c.Incidence), 2) AS avg_incidence,
+       COUNT(DISTINCT n.State_name, n.`Year`) AS state_years
+FROM nbr n
+JOIN Has_Cancer_Incidence hc ON hc.State_name = n.State_name
+JOIN Cancer_incidence c ON c.Entry_num = hc.Entry_num AND c.`Year` = n.`Year`
+GROUP BY pct_bucket
+ORDER BY pct_bucket;
+
+-- Q11
+WITH house AS (
+  SELECT `Year`,
+         IF(100 * COUNT(DISTINCT CASE WHEN Party LIKE 'Rep%' THEN Bioguide_id END)
+                / COUNT(DISTINCT Bioguide_id) > 50, 'R', 'D') AS majority
+  FROM Has_legislator
+  WHERE Chamber = 'house'
+  GROUP BY `Year`
+),
+flips AS (
+  SELECT `Year`,
+         COALESCE(majority <> LAG(majority) OVER (ORDER BY `Year`), 0) AS flipped
+  FROM house
+),
+after AS (
+  SELECT `Year`,
+         COALESCE(LAG(flipped) OVER (ORDER BY `Year`), 0) AS after_flip
+  FROM flips
+),
+sp AS (
+  SELECT YEAR(`Date`) AS `Year`, AVG(Price) AS avg_price
+  FROM `S&P500_Historical_Data`
+  GROUP BY YEAR(`Date`)
+)
+SELECT IF(a.after_flip, 'Year after flip', 'No flip') AS grp,
+       ROUND(AVG(sp.avg_price), 2) AS avg_sp500,
+       COUNT(*) AS years
+FROM after a
+JOIN sp ON sp.`Year` = a.`Year`
+GROUP BY a.after_flip;

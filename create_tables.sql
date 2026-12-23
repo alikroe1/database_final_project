@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS SP500 (
   Volume VARCHAR(20),
   `Change` DECIMAL(6,2)
 );
-CREATE OR REPLACE TABLE Governor (
+CREATE TABLE IF NOT EXISTS Governor (
   Governor_ID INT NOT NULL,
   Name VARCHAR(100) NOT NULL,
   State CHAR(2) NOT NULL,
@@ -38,7 +38,7 @@ CREATE OR REPLACE TABLE Governor (
   PRIMARY KEY (Governor_ID, Start_Year)
 );
 
-CREATE OR REPLACE TABLE President (
+CREATE TABLE IF NOT EXISTS President (
   PresID INT NOT NULL,
   Name VARCHAR(100) NOT NULL,
   Party VARCHAR(60),
@@ -47,8 +47,41 @@ CREATE OR REPLACE TABLE President (
   PRIMARY KEY (PresID, Start_Year)
 );
 
-CREATE OR REPLACE TABLE Borders (
+CREATE TABLE IF NOT EXISTS Borders (
   State_name VARCHAR(30) NOT NULL,
   Bordering_state_name VARCHAR(30) NOT NULL,
   PRIMARY KEY (State_name, Bordering_state_name)
+);
+
+CREATE TABLE IF NOT EXISTS Treasury (
+  `Date` DATE PRIMARY KEY,
+  `Yield` DECIMAL(6,3) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS Economic_statistics (
+  `state` VARCHAR(50) NOT NULL,
+  `year` SMALLINT NOT NULL,
+  `realGDP` DECIMAL(15,3),
+  `realPersonalIncome` DECIMAL(15,3),
+  `realPCE` DECIMAL(15,3),
+  `GDP` DECIMAL(15,3),
+  `personalIncome` DECIMAL(15,3),
+  `disposablePersonalIncome` DECIMAL(15,3),
+  `personalConsumption` DECIMAL(15,3),
+  `realPerCapitaPersonalIncome` DECIMAL(12,3),
+  `realPerCapitaPCE` DECIMAL(12,3),
+  `perCapitaPersonalIncome` DECIMAL(12,3),
+  `perCapitaDisposablePersonalIncome` DECIMAL(12,3),
+  `perCapitaPCE` DECIMAL(12,3),
+  `regionalPriceParity` DECIMAL(7,3),
+  `regionalPriceDeflator` DECIMAL(7,3),
+  `totalEmployment` INT,
+  PRIMARY KEY (`state`, `year`)
+);
+
+CREATE TABLE IF NOT EXISTS state_population (
+  `state` VARCHAR(50) NOT NULL,
+  `year` SMALLINT NOT NULL,
+  `population` INT,
+  PRIMARY KEY (`state`, `year`)
 );
