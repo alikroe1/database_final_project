@@ -85,3 +85,19 @@ CREATE TABLE IF NOT EXISTS state_population (
   `population` INT,
   PRIMARY KEY (`state`, `year`)
 );
+
+CREATE TABLE IF NOT EXISTS state_health_expenditure (
+  `State_name` VARCHAR(50) NOT NULL,
+  `Year` SMALLINT NOT NULL,
+  `Expenditure` INT NOT NULL,
+  PRIMARY KEY (`State_name`, `Year`)
+);
+
+CREATE TABLE IF NOT EXISTS cancer_incidence (
+  `State_name` VARCHAR(50) NOT NULL,
+  `Year` SMALLINT NOT NULL,
+  `Sex` VARCHAR(10) NOT NULL,
+  `Race` VARCHAR(100) NOT NULL,
+  `Cases` INT,
+  PRIMARY KEY (`State_name`, `Year`, `Sex`, `Race`)
+);
